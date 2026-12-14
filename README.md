@@ -89,11 +89,11 @@ The vCenter with the highest tier pays the full price. Every other vCenter of th
 | Disaster recovery or standby vCenter (mostly passive, no more hosts than the vCenter it protects) | 50 % |
 | Lab or test vCenter (up to 4 hosts, not used for production) | free |
 
-These discounts do not combine with each other. They do combine with the early adopter offer.
+These discounts do not combine with each other, nor with the early adopter offer.
 
 ### Early adopter offer
 
-The management pack is in its test phase. The **first 5 customers get 50 % off the first year** of their license, in return for:
+The management pack is in its test phase. The **first 5 customers get 50 % off the first year** of the license of their full-price vCenter (the one with the highest tier), in return for:
 
 * feedback on what works and what is missing;
 * permission to mention them as an (anonymous) reference.
