@@ -10,6 +10,7 @@
 |---|---|
 | **Latest release** (management packs and documentation) | [BPIT.VMware.zip](https://github.com/BPITConsulting/vmware-scom/releases/latest/download/BPIT.VMware.zip) |
 | Release notes and earlier versions | [Releases](https://github.com/BPITConsulting/vmware-scom/releases) |
+| **Trial license, price quote or question** | [Contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg) |
 
 These links always point to the newest version.
 
@@ -52,7 +53,7 @@ The same documents are in the zip file.
 
 1. Download [BPIT.VMware.zip](https://github.com/BPITConsulting/vmware-scom/releases/latest/download/BPIT.VMware.zip) and import the management packs in SCOM: Library, Discovery, Monitoring, Visualization, and optionally Correlation.
 2. Register your vCenter on the watcher node and create the Run As account (installation guide §6 and §7).
-3. Request a **30-day trial license** from BP IT Consulting with the instance UUID of your vCenter (installation guide §8 and §9).
+3. Request a **30-day trial license** with the [contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg), with the instance UUID of your vCenter (installation guide §8 and §9).
 4. Install the license on the watcher node (installation guide §10). The first health states appear within minutes.
 
 ## License
@@ -65,7 +66,7 @@ The management pack needs a license per vCenter, issued by BP IT Consulting. Wit
 
 ## Contact
 
-To request a trial license or ask a question, contact BP IT Consulting: CONTACT_PLACEHOLDER.
+To request a trial license or a price quote, or to ask a question, use the **[contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg)**. BP IT Consulting answers by e-mail.
 
 ---
 
