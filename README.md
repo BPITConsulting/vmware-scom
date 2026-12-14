@@ -62,7 +62,7 @@ The same documents are in the zip file.
 The management pack needs a license per vCenter, issued by BP IT Consulting. Without a license it discovers and monitors nothing for that vCenter: only the monitor *BP IT License* is active, and its alert shows the instance UUID you need to request the license.
 
 * **Trial:** 30 days, with full functionality.
-* **After the trial:** a yearly subscription (see *Pricing*), or a perpetual license on request. Converting needs no new import: you receive a new license line.
+* **After the trial:** a yearly subscription or a perpetual license (see *Pricing*). Converting needs no new import: you receive a new license line.
 * **Local check:** the license is checked on the watcher node. The management pack does not contact BP IT Consulting or the internet, and sends no data outside your network.
 
 ## Pricing
@@ -90,6 +90,20 @@ The vCenter with the highest tier pays the full price. Every other vCenter of th
 | Lab or test vCenter (up to 4 hosts, not used for production) | free |
 
 These discounts do not combine with each other, nor with the early adopter offer.
+
+### Perpetual license
+
+Instead of the yearly subscription, you can buy a perpetual license per vCenter, paid once: 2.5 times the yearly price of that vCenter, after the discounts above.
+
+| Tier | Perpetual license, once | Maintenance per year, from the second year |
+|---|---|---|
+| Small | € 3,000 | € 600 |
+| Medium | € 6,000 | € 1,200 |
+| Large | € 12,000 | € 2,400 |
+
+* **First year:** new versions and support by e-mail are included.
+* **Maintenance** from the second year: 20 % of the license price per year, for new versions and support by e-mail. It is optional: without maintenance the license keeps working, with the last version you received.
+* **Early adopter offer:** the same amount as with a subscription, 50 % of one year's subscription of the full-price vCenter, is deducted from the perpetual license.
 
 ### Early adopter offer
 
