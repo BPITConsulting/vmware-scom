@@ -79,6 +79,18 @@ One license per vCenter Server, as a yearly subscription. The tier follows the n
 
 Included: all new versions released during the subscription, and support by e-mail (best effort, answer within 2 business days).
 
+### More than one vCenter
+
+The vCenter with the highest tier pays the full price. Every other vCenter of the same customer gets a discount on its own tier:
+
+| vCenter | Discount on its tier |
+|---|---|
+| Additional production vCenter | 25 % |
+| Disaster recovery or standby vCenter (mostly passive, no more hosts than the vCenter it protects) | 50 % |
+| Lab or test vCenter (up to 4 hosts, not used for production) | free |
+
+These discounts do not combine with each other. They do combine with the early adopter offer.
+
 ### Early adopter offer
 
 The management pack is in its test phase. The **first 5 customers get 50 % off the first year** of their license, in return for:
@@ -86,7 +98,7 @@ The management pack is in its test phase. The **first 5 customers get 50 % off t
 * feedback on what works and what is missing;
 * permission to mention them as an (anonymous) reference.
 
-### Installation package: € 950
+### Installation package: € 899
 
 A fixed-price, remote installation by BP IT Consulting, for one SCOM management group and up to two vCenters:
 
