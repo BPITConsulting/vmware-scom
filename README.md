@@ -11,6 +11,7 @@
 | **Latest release** (management packs and documentation) | [BPIT.VMware.zip](https://github.com/BPITConsulting/vmware-scom/releases/latest/download/BPIT.VMware.zip) |
 | Release notes and earlier versions | [Releases](https://github.com/BPITConsulting/vmware-scom/releases) |
 | **Trial license, price quote or question** | [Contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg) |
+| Prices, early adopter offer and installation package | [Pricing](#pricing) |
 
 These links always point to the newest version.
 
@@ -61,8 +62,42 @@ The same documents are in the zip file.
 The management pack needs a license per vCenter, issued by BP IT Consulting. Without a license it discovers and monitors nothing for that vCenter: only the monitor *BP IT License* is active, and its alert shows the instance UUID you need to request the license.
 
 * **Trial:** 30 days, with full functionality.
-* **After the trial:** a subscription or a perpetual license. Converting needs no new import: you receive a new license line.
+* **After the trial:** a yearly subscription (see *Pricing*), or a perpetual license on request. Converting needs no new import: you receive a new license line.
 * **Local check:** the license is checked on the watcher node. The management pack does not contact BP IT Consulting or the internet, and sends no data outside your network.
+
+## Pricing
+
+### License
+
+One license per vCenter Server, as a yearly subscription. The tier follows the number of ESXi hosts managed by that vCenter.
+
+| Tier | ESXi hosts in the vCenter | Price per vCenter per year |
+|---|---|---|
+| Small | up to 8 | € 1,200 |
+| Medium | up to 32 | € 2,400 |
+| Large | unlimited | € 4,800 |
+
+Included: all new versions released during the subscription, and support by e-mail (best effort, answer within 2 business days).
+
+### Early adopter offer
+
+The management pack is in its test phase. The **first 5 customers get 50 % off the first year** of their license, in return for:
+
+* feedback on what works and what is missing;
+* permission to mention them as an (anonymous) reference.
+
+### Installation package: € 950
+
+A fixed-price, remote installation by BP IT Consulting, for one SCOM management group and up to two vCenters:
+
+* check of the requirements: vCenter service account, certificate, network access;
+* setup of the watcher node and registration of your vCenters;
+* import of the management packs, Run As account and license;
+* check of the inventory, health states, alerts and performance data;
+* optional: the link between VMs and Windows computers in SCOM;
+* a handover session, and a follow-up call after one week to tune thresholds and noisy monitors.
+
+All prices are in euro, excluding VAT. To order, request a quote or ask about larger environments, use the **[contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg)**.
 
 ## Contact
 
