@@ -15,11 +15,10 @@ These links always point to the newest version.
 
 ## Documentation
 
-| Document | Language |
+| Document | Content |
 |---|---|
-| [Overview of the management pack](https://github.com/BPITConsulting/vmware-scom/releases/latest/download/BPIT-VMware-Overview-EN.pdf): what it discovers and monitors, how it works | English |
-| [Overzicht van het management pack](https://github.com/BPITConsulting/vmware-scom/releases/latest/download/BPIT-VMware-Overzicht-NL.pdf) | Nederlands |
-| [Installation and licensing guide](https://github.com/BPITConsulting/vmware-scom/releases/latest/download/BPIT-VMware-Installation-Guide-EN.pdf): step by step, from import to license | English |
+| [Overview of the management pack](https://github.com/BPITConsulting/vmware-scom/releases/latest/download/BPIT-VMware-Overview-EN.pdf) | what it discovers and monitors, how it works |
+| [Installation and licensing guide](https://github.com/BPITConsulting/vmware-scom/releases/latest/download/BPIT-VMware-Installation-Guide-EN.pdf) | step by step, from import to license |
 
 The same documents are in the zip file.
 
