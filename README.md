@@ -2,7 +2,9 @@
 
 **BP IT VMware vSphere Management Pack** brings your complete VMware vSphere environment into System Center Operations Manager (SCOM): inventory, health, vCenter alarms and performance data, from one Windows server, without agents on the ESXi hosts or in the virtual machines.
 
-*Supplier: BP IT Consulting. Status: test phase.*
+*Supplier: [BP IT Consulting](https://www.bpitconsulting.be/en/). Status: test phase.*
+
+**Product page:** [www.bpitconsulting.be/en/vmware-scom-management-pack/](https://www.bpitconsulting.be/en/vmware-scom-management-pack/)
 
 ## Download
 
@@ -12,6 +14,7 @@
 | Release notes and earlier versions | [Releases](https://github.com/BPITConsulting/vmware-scom/releases) |
 | **Trial license, price quote or question** | [Contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg) |
 | Prices, early adopter offer and installation package | [Pricing](#pricing) |
+| Product page on the website | [bpitconsulting.be](https://www.bpitconsulting.be/en/vmware-scom-management-pack/) |
 
 These links always point to the newest version.
 
@@ -128,6 +131,8 @@ All prices are in euro, excluding VAT. To order, request a quote or ask about la
 ## Contact
 
 To request a trial license or a price quote, or to ask a question, use the **[contact form](https://forms.cloud.microsoft/e/hPh8x9NZzg)**. BP IT Consulting answers by e-mail.
+
+More about the management pack and the other services of BP IT Consulting: [www.bpitconsulting.be](https://www.bpitconsulting.be/en/vmware-scom-management-pack/).
 
 ---
 
