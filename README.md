@@ -43,6 +43,34 @@ The same documents are in the zip file.
 * **Optional link with Windows:** every VM is linked to the Windows computer in SCOM that runs in it, and a view shows the Windows VMs without a SCOM agent.
 * **Light and read-only:** one logon and a few bulk queries per vCenter every 5 minutes. Nothing is installed on ESXi or in the VMs, PowerCLI is not needed, and nothing is changed in vCenter.
 
+## Screenshots
+
+*These are mockups with illustrative data from a fictional environment. They show what the management pack adds to the SCOM console, and what a dashboard on its health states and performance data can look like, for example in SquaredUp. Click an image to see it full size.*
+
+### Dashboard: vSphere overview
+
+Health of every object type, CPU and memory per cluster, failover capacity, the datastores with the least free space, the VMs with the most CPU ready, and the active alerts.
+
+![Dashboard mockup: vSphere overview](images/dashboard-vsphere-overview.png)
+
+### Dashboard: one cluster
+
+The hosts of a cluster, its failover capacity over 24 hours, memory and CPU per host, its virtual machines and its alerts.
+
+![Dashboard mockup: one cluster](images/dashboard-cluster.png)
+
+### SCOM console: active alerts
+
+Every alert name starts with *VMware -*. The description says what is wrong and why: here, the cluster would need 104 % of its remaining memory if its largest host failed.
+
+![SCOM console mockup: active alerts](images/scom-active-alerts.png)
+
+### SCOM console: ESXi hosts
+
+The state of every host, with its cluster, ESXi version and build, hardware model, CPU cores and memory.
+
+![SCOM console mockup: ESXi hosts](images/scom-esxi-hosts.png)
+
 ## Requirements
 
 | Component | Requirement |
