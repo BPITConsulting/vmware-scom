@@ -1,6 +1,6 @@
 # VMware vSphere Management Pack for SCOM
 
-**BP IT VMware vSphere Management Pack** brings your complete VMware vSphere environment into System Center Operations Manager (SCOM): inventory, health, vCenter alarms and performance data, from one Windows server, without agents on the ESXi hosts or in the virtual machines.
+**BP IT VMware vSphere Management Pack** brings your complete VMware vSphere environment into System Center Operations Manager (SCOM): inventory, health, vCenter alarms, vSphere events and performance data, from one Windows server, without agents on the ESXi hosts or in the virtual machines.
 
 *Supplier: [BP IT Consulting](https://www.bpitconsulting.be/en/). Status: test phase.*
 
@@ -39,9 +39,10 @@ The same documents are in the zip file.
   * virtual machines: on/off, CPU ready, memory swapping and ballooning, snapshot consolidation;
   * optional: VMware Tools status, snapshot age and size, VM disk latency.
 * **vCenter alarms** become SCOM alerts, and close by themselves when the alarm clears.
+* **vSphere events** become SCOM alerts: a VM restarted by vSphere HA, a failed VM migration, an ESXi host that restarted unexpectedly (planned restarts stay quiet).
 * **Performance data:** 35 counters every 5 minutes, for reports and dashboards (for example SquaredUp).
 * **Optional link with Windows:** every VM is linked to the Windows computer in SCOM that runs in it, and a view shows the Windows VMs without a SCOM agent.
-* **Light and read-only:** one logon and a few bulk queries per vCenter every 5 minutes. Nothing is installed on ESXi or in the VMs, PowerCLI is not needed, and nothing is changed in vCenter.
+* **Light and read-only:** one logon and a few bulk queries per vCenter every 5 minutes, shared by all monitors and rules. Nothing is installed on ESXi or in the VMs, PowerCLI is not needed, and nothing is changed in vCenter.
 
 ## Screenshots
 
